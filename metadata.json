@@ -1,0 +1,6 @@
+{
+  "name": "MODAVÉ — Editorial Fashion Atelier",
+  "description": "MODAVÉ — Wear Your Style. Define Your Identity. Luxury contemporary B2C fashion e-commerce platform for Men, Women, Kids, and Accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
